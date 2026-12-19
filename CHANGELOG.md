@@ -2,6 +2,16 @@
 
 Versions follow [semantic versioning](https://semver.org/). Within API version 1, nothing in [core/api.php](core/api.php) is removed or changed ([docs/en/compatibility.md](docs/en/compatibility.md)). Any change to the HTML the core prints for themes is listed under **HTML changes**.
 
+## 1.13.0
+
+- **Italian.** The panel, the installer, the default theme and the two official plugins now speak Italian, from a community contribution ([pull request 21](https://github.com/PageBrick/pagebrick/pull/21), by mrCabez). It is a language like the other three: the installer offers it, a person picks it in the panel's language menu (the sign-in screen follows an Italian browser), and a site can have it as its main language or as an extra one under `/it-it`, with `og:locale` `it_IT`. A text that is still missing shows in Portuguese, as in any language. The documentation stays in Portuguese, English and Spanish.
+- No change in the public API and nothing in the HTML the core prints. A site that does not use Italian prints exactly what it printed before. The default theme (1.1.1) is renewed by the update, as always.
+- For developers: `PB_LOCALES` and `PB_LOCALE_PATHS` have a fourth entry. Code that loops over them (the pickers do) offers Italian by itself; code that assumed three languages should not.
+
+## Blog plugin 1.2.1 and Contact form plugin 1.3.1
+
+Both are official plugins, so a site that already has them gets these versions from the catalog (**Plugins → Update**). They only add their Italian texts and their Italian name and description; nothing else changes.
+
 ## 1.12.0
 
 - **An additional catalog, for plugins and themes that are not in the public store.** **Settings → Updates → Additional catalog** (administrators), or `'extra_catalog_url'` in `config.php`, takes a second address. Its plugins and themes join the public ones with the same **Install** and **Update** buttons (a new version of an installed plugin shows on the Updates and Plugins screens within the hour), and with the same check: a package that the project's key did not sign is refused. It can add packages and nothing else: never PageBrick itself, never a package the public catalog already has, at most 50 of each. Each catalog keeps its own last good copy, so one that is down never takes the other's entries off the list. The address is a secret (whoever runs the catalog puts the site's key in it), so after saving the panel shows only its host and no message repeats it; it is asked once before it is saved. Made for an agency's closed plugins: a site that leaves it empty works exactly as before. Nothing changes in `core/api.php` or in the HTML printed for themes.
