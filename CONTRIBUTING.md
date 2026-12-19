@@ -57,7 +57,7 @@ The texts in the code are written in Portuguese, and each language file maps the
 'Salvar' => 'Save',
 ```
 
-- The panel's texts are in [core/lang](core/lang) (`en.php` and `es.php`). The official plugins have their own `lang/` folders (`content/plugins/blog/lang`, `content/plugins/contact-form/lang`).
+- The panel's texts are in [core/lang](core/lang) (`en.php`, `es.php` and, from the community, `it.php`). The official plugins have their own `lang/` folders (`content/plugins/blog/lang`, `content/plugins/contact-form/lang`).
 - To add a language, copy `en.php` to your language's name (for example `fr.php`) and translate the right-hand side, keeping the left-hand side as it is. Do the same for the plugins' `lang/` files. Partial translations are welcome: anything missing simply shows in Portuguese.
 - Don't worry about the code that registers a new language: send the files and a maintainer will wire it in, or do it with you in the pull request.
 - To fix a translation that is already there, edit the same files.

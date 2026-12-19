@@ -29,7 +29,7 @@ Hacer clic en **Actualizar** nunca debe romper un sitio que alguien construyó. 
 
 ## Qué hace
 
-- Instalador por pasos (idioma, comprobación del servidor, base de datos, sitio) que crea un sitio de ejemplo terminado: Inicio, Nosotros, Servicios, Contacto y Política de privacidad, con fotos. En portugués, inglés o español.
+- Instalador por pasos (idioma, comprobación del servidor, base de datos, sitio) que crea un sitio de ejemplo terminado: Inicio, Nosotros, Servicios, Contacto y Política de privacidad, con fotos. En portugués, inglés, español o italiano.
 - Páginas con campos, secciones que quien edita puede ocultar, historial con "restaurar", borradores y vista previa.
 - Logo, color y estilo de fuente en **Configuración → Apariencia** (administradores); WhatsApp, datos de contacto y redes sociales en **Contacto**.
 - Temas que puedes cambiar sin perder contenido, con vista previa privada antes de activarlos.
@@ -37,7 +37,7 @@ Hacer clic en **Actualizar** nunca debe romper un sitio que alguien construyó. 
 - Tienda de plugins y temas con paquetes firmados, subida de .zip, actualizaciones con copia de seguridad, "volver a una versión anterior" y deshacer automático si una versión nueva falla.
 - Cortacircuitos (protección automática): un plugin o tema roto se desactiva solo y el sitio sigue en línea. Modo seguro con enlace de rescate.
 - Actualizaciones de PageBrick en un clic, que después revisan todo el sitio y vuelven atrás solas si algo se rompió.
-- Sitios en más de un idioma: el principal en la raíz y los demás en /pt-br, /es-es o /en-us, con páginas, menús y textos traducidos.
+- Sitios en más de un idioma: el principal en la raíz y los demás en /pt-br, /es-es, /en-us o /it-it, con páginas, menús y textos traducidos.
 - Una barra discreta en el sitio para quien ha iniciado sesión en el panel: el camino de vuelta, acciones rápidas y una vista en vivo que recarga la página cuando se guarda algo.
 - Panel limpio, con menú lateral, claro, oscuro o el del sistema (el predeterminado), que cada persona elige en el menú de su cuenta.
 - API de contenido (JSON) para front-ends hechos con Next.js, Astro o cualquier otro framework.

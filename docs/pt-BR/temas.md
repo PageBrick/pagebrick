@@ -305,7 +305,7 @@ Enquanto o site está **Em construção** ou **Em manutenção** (Painel → Sit
 
 ## Sites em mais de um idioma
 
-Um site pode ser oferecido em idiomas extras (Configurações, a engrenagem do menu lateral → Endereço e idiomas). O idioma principal fica na raiz (`/sobre`); os outros, com prefixo: `/en-us/about`, `/es-es/nosotros`, `/pt-br/sobre`. Cada página ganha as suas traduções em **Páginas**, os menus levam às páginas traduzidas e os textos de Aparência e contato também podem ser traduzidos. Os seus templates não mudam: `$page`, `$site`, os menus e `__()` já falam o idioma de quem visita, e o `pb_head()` acrescenta as tags `hreflang` que os buscadores precisam.
+Um site pode ser oferecido em idiomas extras (Configurações, a engrenagem do menu lateral → Endereço e idiomas). O idioma principal fica na raiz (`/sobre`); os outros, com prefixo: `/en-us/about`, `/es-es/nosotros`, `/pt-br/sobre`, `/it-it/chi-siamo`. Cada página ganha as suas traduções em **Páginas**, os menus levam às páginas traduzidas e os textos de Aparência e contato também podem ser traduzidos. Os seus templates não mudam: `$page`, `$site`, os menus e `__()` já falam o idioma de quem visita, e o `pb_head()` acrescenta as tags `hreflang` que os buscadores precisam.
 
 Para um seletor de idioma, use `pb_language_links()`. Ela devolve os idiomas do site com `locale`, `name`, `url` e `current`, cada um levando a esta página naquele idioma (ou à página inicial dele), e uma lista vazia num site de um idioma só:
 
@@ -323,7 +323,7 @@ Para um seletor de idioma, use `pb_language_links()`. Ela devolve os idiomas do 
 
 ## Traduções
 
-Envolva os textos do seu tema em `__()` e adicione `lang/en.php` e `lang/es.php` retornando `['texto original em português' => 'tradução']`. O idioma do site é escolhido na instalação (português, inglês ou espanhol) e o visitante vê o site nesse idioma.
+Envolva os textos do seu tema em `__()` e adicione `lang/en.php` e `lang/es.php` retornando `['texto original em português' => 'tradução']`. O idioma do site é escolhido na instalação (português, inglês, espanhol ou italiano) e o visitante vê o site nesse idioma.
 
 ## Testando e entregando
 

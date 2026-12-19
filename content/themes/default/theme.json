@@ -6,6 +6,7 @@
     "api": 1,
     "i18n": {
         "en": {"name": "PageBrick Default", "description": "A business theme ready to publish: hero with photo, about us, services, numbers, testimonials and contact. Adjustable logo, color and fonts."},
-        "es": {"name": "PageBrick Estándar", "description": "Tema institucional listo para publicar: portada con foto, quiénes somos, servicios, números, testimonios y contacto. Logo, color y tipografía ajustables."}
+        "es": {"name": "PageBrick Estándar", "description": "Tema institucional listo para publicar: portada con foto, quiénes somos, servicios, números, testimonios y contacto. Logo, color y tipografía ajustables."},
+        "it": {"name": "PageBrick Standard", "description": "Un tema aziendale pronto da pubblicare: immagine in evidenza, chi siamo, servizi, numeri, testimonianze e contatti. Logo, colore e caratteri personalizzabili."}
     }
 }

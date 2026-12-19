@@ -29,7 +29,7 @@ Clicar em **Atualizar** nunca pode quebrar um site que alguém construiu. Cada p
 
 ## O que ele faz
 
-- Instalador em etapas (idioma, conferência do servidor, banco de dados, site) que cria um site de exemplo pronto: Início, Sobre, Serviços, Contato e Política de privacidade, com fotos. Em português, inglês ou espanhol.
+- Instalador em etapas (idioma, conferência do servidor, banco de dados, site) que cria um site de exemplo pronto: Início, Sobre, Serviços, Contato e Política de privacidade, com fotos. Em português, inglês, espanhol ou italiano.
 - Páginas com campos, seções que quem edita pode esconder, histórico com "restaurar", rascunhos e pré-visualização.
 - Logo, cor e estilo de letra em **Configurações → Aparência** (administradores); WhatsApp, dados de contato e redes sociais em **Contato**.
 - Temas que você troca sem perder conteúdo, com pré-visualização privada antes de ativar.
@@ -37,7 +37,7 @@ Clicar em **Atualizar** nunca pode quebrar um site que alguém construiu. Cada p
 - Loja de plugins e temas com pacotes assinados, envio de .zip, atualizações com backup, "voltar versão" e desfazer automático se uma versão nova quebrar.
 - Disjuntores: um plugin ou tema quebrado é desligado sozinho e o site continua no ar. Modo de segurança com link de socorro.
 - Atualizações do próprio PageBrick em um clique, que conferem o site inteiro depois e voltam sozinhas se algo quebrou.
-- Sites em mais de um idioma: o principal na raiz e os outros em /pt-br, /es-es ou /en-us, com páginas, menus e textos traduzidos.
+- Sites em mais de um idioma: o principal na raiz e os outros em /pt-br, /es-es, /en-us ou /it-it, com páginas, menus e textos traduzidos.
 - Uma barra discreta no site para quem está logado no painel: o caminho de volta, ações rápidas e uma visão ao vivo que recarrega a página quando algo é salvo.
 - Painel limpo, com menu lateral, claro, escuro ou o do sistema (o padrão), escolhido por cada pessoa no menu da conta.
 - API de conteúdo (JSON) para front-ends feitos com Next.js, Astro ou qualquer outro framework.

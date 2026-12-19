@@ -305,7 +305,7 @@ Mientras el sitio está **En construcción** o **En mantenimiento** (Panel → E
 
 ## Sitios en más de un idioma
 
-Un sitio puede ofrecerse en idiomas extra (Configuración, el engranaje del menú lateral → Dirección e idiomas). El idioma principal vive en la raíz (`/nosotros`); los demás, con prefijo: `/en-us/about`, `/pt-br/sobre`, `/es-es/nosotros`. Cada página recibe sus traducciones en **Páginas**, los menús llevan a las páginas traducidas y los textos de Apariencia y contacto también se pueden traducir. Tus plantillas no cambian: `$page`, `$site`, los menús y `__()` ya hablan el idioma del visitante, y `pb_head()` agrega las etiquetas `hreflang` que necesitan los buscadores.
+Un sitio puede ofrecerse en idiomas extra (Configuración, el engranaje del menú lateral → Dirección e idiomas). El idioma principal vive en la raíz (`/nosotros`); los demás, con prefijo: `/en-us/about`, `/pt-br/sobre`, `/es-es/nosotros`, `/it-it/chi-siamo`. Cada página recibe sus traducciones en **Páginas**, los menús llevan a las páginas traducidas y los textos de Apariencia y contacto también se pueden traducir. Tus plantillas no cambian: `$page`, `$site`, los menús y `__()` ya hablan el idioma del visitante, y `pb_head()` agrega las etiquetas `hreflang` que necesitan los buscadores.
 
 Para un selector de idioma, usa `pb_language_links()`. Devuelve los idiomas del sitio con `locale`, `name`, `url` y `current`, cada uno llevando a esta página en ese idioma (o a su página de inicio), y una lista vacía en un sitio de un solo idioma:
 
@@ -323,7 +323,7 @@ Para un selector de idioma, usa `pb_language_links()`. Devuelve los idiomas del 
 
 ## Traducciones
 
-Envuelve los textos propios de tu tema en `__()` y agrega `lang/en.php` y `lang/es.php`, que devuelven `['texto en portugués u original' => 'traducción']`. El idioma del sitio se elige en la instalación (portugués, inglés o español) y el visitante ve el sitio en ese idioma.
+Envuelve los textos propios de tu tema en `__()` y agrega `lang/en.php` y `lang/es.php`, que devuelven `['texto en portugués u original' => 'traducción']`. El idioma del sitio se elige en la instalación (portugués, inglés, español o italiano) y el visitante ve el sitio en ese idioma.
 
 ## Probar y entregar
 

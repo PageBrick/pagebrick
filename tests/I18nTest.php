@@ -136,6 +136,53 @@ final class I18nTest extends TestCase
         $this->assertSame([], array_values(array_unique($portuguese[0])), 'Portuguese left on English screens (wrap it in __()).');
     }
 
+    /** Italian came from a contributor (pull request 21): a text may still be missing (it shows in Portuguese), but none may break its %s and %d. */
+    public function test_the_italian_texts_keep_their_placeholders(): void
+    {
+        $count = fn(string $s) => preg_match_all('/%(\d\$)?[sd]/', $s, $m) ? array_count_values($m[0]) : [];
+        foreach (array_keys(self::AREAS) as $dir) {
+            foreach (require PB_ROOT . "/$dir/it.php" as $pt => $translation) {
+                $this->assertEquals($count($pt), $count($translation), "$dir/it.php: \"$translation\" must keep the %s and %d of \"$pt\".");
+            }
+        }
+    }
+
+    public function test_a_site_installed_in_italian_is_in_italian_everywhere(): void
+    {
+        $this->site('it');
+        foreach (['chi-siamo', 'servizi', 'contatti', 'privacy-policy'] as $slug) {
+            $this->assertNotNull(pb_page_by_slug($slug), "the demo page /$slug");
+        }
+        pbb_save(pbb_create('Primo articolo'), ['title' => 'Primo articolo', 'slug' => '', 'status' => 'published', 'published_on' => date('Y-m-d'), 'f' => []]);
+        $category = pbb_save_category(0, 'Consigli', '', 0, '');
+
+        $site = '';
+        foreach (['/', '/chi-siamo', '/servizi', '/contatti', '/privacy-policy', '/blog', '/blog/primo-articolo', '/blog/categoria/consigli', '/non-esiste'] as $path) {
+            $site .= $this->visit($path);
+        }
+        $this->assertStringContainsString('<html lang="it">', $site);
+        $this->assertStringContainsString('<meta property="og:locale" content="it_IT">', $site);
+
+        $panel = '';
+        $screens = [['/admin'], ['/admin/pages'], ['/admin/pages/edit', ['id' => (string) pb_home_page_id()]], ['/admin/media'], ['/admin/menus'],
+            ['/admin/settings'], ['/admin/general'], ['/admin/account'], ['/admin/users'], ['/admin/plugins'], ['/admin/plugins/settings', ['plugin' => 'blog']],
+            ['/admin/themes'], ['/admin/updates'], ['/admin/email'], ['/admin/p/mensagens'], ['/admin/p/blog'],
+            ['/admin/p/blog', ['aba' => 'categorias', 'editar' => (string) $category]], ['/admin/p/blog', ['editar' => '1']], ['/admin/p/blog', ['aba' => 'importar']]];
+        foreach ($screens as $screen) {
+            $panel .= $this->panel(...$screen);
+        }
+        $this->assertStringContainsString('Modulo di contatto', $panel, 'the plugin name comes from the manifest');
+        $this->assertStringContainsString('PageBrick Standard', $panel, 'the theme name comes from the manifest');
+        $_SESSION = [];
+        $panel .= $this->panel('/admin/login') . $this->panel('/admin/forgot') . $this->panel('/admin/reset', ['token' => 'old']);
+        $this->assertStringContainsString('<html lang="it">', $panel);
+
+        // Italian has no ã, õ, ç, ê, â, ô, á or ú: a word with one of them is Portuguese that escaped translation.
+        // (Language pickers list each language in its own name, "Português (Brasil)", on purpose.)
+        preg_match_all('/[^\s<>"]*[ãõçêâôáú][^\s<>"]*/iu', str_replace(PB_LOCALES, '', $site . $panel), $portuguese);
+        $this->assertSame([], array_values(array_unique($portuguese[0])), 'Portuguese left on Italian screens (wrap it in __()).');
+    }
+
     public function test_each_user_can_see_the_panel_in_another_language(): void
     {
         $this->site('pt-BR');

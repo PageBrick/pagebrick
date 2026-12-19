@@ -29,7 +29,7 @@ Clicking **Update** must never break a site someone built. Every promise below i
 
 ## What it does
 
-- Step-by-step installer (language, server check, database, site) that creates a finished example site: Home, About, Services, Contact and Privacy policy, with photos. In Portuguese, English or Spanish.
+- Step-by-step installer (language, server check, database, site) that creates a finished example site: Home, About, Services, Contact and Privacy policy, with photos. In Portuguese, English, Spanish or Italian.
 - Pages with fields, sections editors can hide, history with "restore", drafts and preview.
 - Logo, color and font style under **Settings → Appearance** (administrators); WhatsApp, contact details and social links under **Contact**.
 - Themes you can switch without losing content, with a private preview before activating.
@@ -37,7 +37,7 @@ Clicking **Update** must never break a site someone built. Every promise below i
 - Plugin and theme store with signed packages, .zip upload, updates with backup, "roll back" and automatic undo if a new version breaks.
 - Circuit breakers: a broken plugin or theme is switched off on its own and the site stays up. Safe mode with a rescue link.
 - One-click updates of PageBrick itself that check the whole site afterwards and go back on their own if anything broke.
-- Sites in more than one language: the main one at the root, others under /pt-br, /es-es or /en-us, with translated pages, menus and texts.
+- Sites in more than one language: the main one at the root, others under /pt-br, /es-es, /en-us or /it-it, with translated pages, menus and texts.
 - A discreet bar on the site for people signed in to the panel: the way back, quick actions and a live view that reloads the page when something is saved.
 - A clean panel with a side menu that is light, dark or the system's (the default), chosen by each person in their account menu.
 - Content API (JSON) for front ends built with Next.js, Astro or any other framework.

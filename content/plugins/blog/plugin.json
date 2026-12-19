@@ -6,6 +6,7 @@
     "api": 1,
     "i18n": {
         "en": {"description": "Dated posts organized in categories and subcategories. Name and address are configurable: Blog at /blog, News at /news, Articles at /articles…"},
-        "es": {"description": "Textos con fecha, organizados en categorías y subcategorías. El nombre y la dirección se configuran: Blog en /blog, Noticias en /noticias, Artículos en /articulos…"}
+        "es": {"description": "Textos con fecha, organizados en categorías y subcategorías. El nombre y la dirección se configuran: Blog en /blog, Noticias en /noticias, Artículos en /articulos…"},
+        "it": {"description": "Articoli con data, organizzati in categorie e sottocategorie. Il nome e l'indirizzo sono configurabili: Blog in /blog, Notizie in /notizie, Articoli in /articoli…"}
     }
 }

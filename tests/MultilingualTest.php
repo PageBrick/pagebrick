@@ -58,6 +58,8 @@ final class MultilingualTest extends TestCase
         $this->assertSame(['pt-BR', 'es'], pb_site_locales(), 'the main language and unknown codes are ignored');
         $this->assertSame('/es-es/servicios', pb_locale_path('es', '/servicios'));
         $this->assertSame('/sobre', pb_locale_path('pt-BR', '/sobre'));
+        $this->assertSame('/it-it/servizi', pb_locale_path('it', '/servizi'));
+        $this->assertSame('it_IT', pb_og_locale('it'));
     }
 
     public function test_a_translated_page_lives_under_its_language_prefix(): void
@@ -278,6 +280,8 @@ final class MultilingualTest extends TestCase
         $this->assertSame('en', pb_browser_locale('en'), 'the sign-in screen falls back to the site when the browser says nothing');
         $_SERVER['HTTP_ACCEPT_LANGUAGE'] = 'es-ES,es;q=0.9';
         $this->assertSame('es', pb_browser_locale('en'), 'otherwise it speaks the browser\'s language');
+        $_SERVER['HTTP_ACCEPT_LANGUAGE'] = 'it-IT,it;q=0.9,en;q=0.8';
+        $this->assertSame('it', pb_browser_locale('en'));
         unset($_SERVER['HTTP_ACCEPT_LANGUAGE']);
     }
 
