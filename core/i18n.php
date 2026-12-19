@@ -9,9 +9,9 @@
 // (pages.translation_of) and live under a prefix: /sobre in the main language, /en-us/about, /es-es/nosotros.
 // Menus follow the translations, and the texts of the site settings (Contact) can be translated too.
 
-const PB_LOCALES = ['pt-BR' => 'Português (Brasil)', 'en' => 'English', 'es' => 'Español'];
+const PB_LOCALES = ['pt-BR' => 'Português (Brasil)', 'en' => 'English', 'es' => 'Español', 'it' => 'Italiano'];
 /** Address prefix of each language when it isn't the site's main one. */
-const PB_LOCALE_PATHS = ['pt-BR' => 'pt-br', 'en' => 'en-us', 'es' => 'es-es'];
+const PB_LOCALE_PATHS = ['pt-BR' => 'pt-br', 'en' => 'en-us', 'es' => 'es-es', 'it' => 'it-it'];
 
 /** The site's languages: the main one first, then the extra ones switched on in the panel. */
 function pb_site_locales(): array
@@ -95,6 +95,9 @@ function pb_browser_locale(string $fallback = 'pt-BR'): string
         if (str_starts_with($tag, 'en')) {
             return 'en';
         }
+        if (str_starts_with($tag, 'it')) {
+            return 'it';
+        }
     }
     return $fallback;
 }
@@ -110,7 +113,7 @@ function pb_date(string $datetime, bool $withTime = false): string
 /** Language tag for social networks (og:locale), e.g. "pt-BR" => "pt_BR". */
 function pb_og_locale(string $locale): string
 {
-    return ['pt-BR' => 'pt_BR', 'en' => 'en_US', 'es' => 'es_ES'][$locale] ?? 'pt_BR';
+    return ['pt-BR' => 'pt_BR', 'en' => 'en_US', 'es' => 'es_ES', 'it' => 'it_IT'][$locale] ?? 'pt_BR';
 }
 
 /** Changes the site's main language; its pages are marked with it so they keep being found. */

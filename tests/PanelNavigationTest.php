@@ -245,7 +245,7 @@ final class PanelNavigationTest extends TestCase
         $this->assertStringContainsString('ana@example.com', $menu);
         $this->assertStringContainsString('Administrador', $menu);
         $this->assertStringContainsString('href="/admin/account"', $menu);
-        $this->assertSame(3, substr_count($menu, 'name="locale"'), 'the three languages');
+        $this->assertSame(count(PB_LOCALES), substr_count($menu, 'name="locale"'), 'every language');
         $this->assertStringContainsString('action="/admin/logout"', $menu);
         $this->assertStringContainsString('data-theme-control', $menu);
         $this->assertStringContainsString('<a class="skip" href="#main">', $html, 'for people who use the keyboard');
